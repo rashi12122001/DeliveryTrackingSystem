@@ -1,0 +1,17 @@
+# Render blueprint. One instance only: SQLite and the per-key rate limiter live in this process.
+services:
+  - type: web
+    name: second-knock
+    runtime: docker
+    plan: starter # the smallest plan that can hold a disk and does not sleep
+    healthCheckPath: /healthz
+    disk: { name: data, mountPath: /data, sizeGB: 1 }
+    envVars:
+      - { key: APP_SECRET, generateValue: true }
+      - { key: OPS_PASSWORD, sync: false }
+      - { key: EVAL_HOOKS, value: "1" }
+      - { key: DEMO, value: "1" }
+      - { key: FEED, value: "1" }
+      - { key: PUBLIC_URL, sync: false }
+      - { key: TMS_API_KEY, sync: false }
+      - { key: ANTHROPIC_API_KEY, sync: false }

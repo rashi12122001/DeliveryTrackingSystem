@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Second Knock</title><link rel="icon" href="data:,"><link rel="stylesheet" href="/style.css"><script src="/index.js" defer></script></head>
+<body><div class="tape"></div><main class="home">
+<div><h1>Second Knock</h1><p class="lead">When a Dellivery parcel cannot be delivered, this assistant messages the customer in their language, agrees a fix, and saves it in the transport system for the courier's next run.</p></div>
+<form class="panel" id="start"><h2>Be the customer</h2><p class="soft">Creates a failed delivery in the TMS sandbox and opens the chat. Reply in English, Hindi, Hinglish or Tamil.</p>
+<div class="row"><label>Why the delivery failed<select name="reason"><option value="CUSTOMER_NOT_REACHABLE">Customer not reachable</option><option value="ADDRESS_ISSUE">Address problem</option><option value="FUTURE_DELIVERY_REQUESTED">Asked for another day</option><option value="CUSTOMER_REFUSED">Refused at the door</option><option value="COD_NOT_READY">Cash not ready</option></select></label>
+<label>First message in<select name="language"><option value="en">English</option><option value="hi">Hindi</option><option value="ta">Tamil</option></select></label><button>Start the chat</button></div><p class="error" id="error" role="alert"></p></form>
+<div class="panel"><h2>Be the operations team</h2><p>See every conversation, step in, and check the numbers.</p><p><a href="/ops">Open the desk</a></p></div>
+</main></body></html>
